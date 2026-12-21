@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "TCG Profit & PSA 10 Scanner — Full Art Hunter",
+  "short_name": "TCG Profit Scanner",
+  "version": "1.0.0",
+  "description": "Net payout, live FX, PSA 10 EV, DEAL badges & cross-platform price search for card listings on eBay, Mercari, SNKRDUNK, Bunjang.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "TCG Profit & PSA 10 Scanner",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://*.ebay.com/*",
+    "https://ebay.com/*",
+    "https://*.mercari.com/*",
+    "https://jp.mercari.com/*",
+    "https://*.snkrdunk.com/*",
+    "https://*.bunjang.co.kr/*",
+    "https://open.er-api.com/*",
+    "https://cdn.jsdelivr.net/*",
+    "https://api.gumroad.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.ebay.com/*",
+        "https://ebay.com/*",
+        "https://*.mercari.com/*",
+        "https://jp.mercari.com/*",
+        "https://*.snkrdunk.com/*",
+        "https://*.bunjang.co.kr/*"
+      ],
+      "js": ["lib/core.js", "lib/i18n.js", "lib/store.js", "config.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "minimum_chrome_version": "111"
+}
