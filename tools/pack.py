@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Build the Chrome Web Store submission ZIP (manifest.json at the ZIP root)."""
+import json
 import os
 import zipfile
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 OUT_DIR = os.path.join(ROOT, "..", "downloads")
-OUT = os.path.join(OUT_DIR, "tcg-profit-scanner-v1.0.0.zip")
+with open(os.path.join(ROOT, "manifest.json"), "r", encoding="utf-8") as fh:
+    VERSION = json.load(fh)["version"]
+OUT = os.path.join(OUT_DIR, f"tcg-profit-scanner-v{VERSION}.zip")
 
 RUNTIME_FILES = [
     "manifest.json",

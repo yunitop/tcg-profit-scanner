@@ -1,6 +1,6 @@
 {
   "name": "tcg-profit-scanner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "TCG Profit & PSA 10 Scanner — Chrome extension (Manifest V3) by Full Art Hunter / GOODPICK LAB",
   "scripts": {

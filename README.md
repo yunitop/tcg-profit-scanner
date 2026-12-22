@@ -3,7 +3,7 @@
 포켓몬·원피스 등 트레이딩 카드 매물을 보는 순간 **수수료·환율·PSA 10 기대수익(EV)** 을 자동 계산해 주는 Chrome 확장프로그램(Manifest V3)입니다.
 서버 비용 **0원** — 모든 계산과 저장은 브라우저 안에서만 실행됩니다.
 
-- 버전: **v1.0.0** (2026-12-21)
+- 버전: **v1.0.1** (2026-12-22)
 - 지원 사이트: **eBay · Mercari (US / JP) · SNKRDUNK · 번개장터**
 - UI 언어: **한국어 · English · 日本語 · 繁體中文 (zh-TW / zh-HK) · Tiếng Việt**
 - 통화: **USD · KRW · JPY · TWD · HKD · VND**
@@ -62,11 +62,11 @@
 | PSA 10 EV 상세 분석 (확률·EV·ROI·손익분기) | 🔒 | ✅ |
 | CSV(Excel) 내보내기 | 🔒 | ✅ |
 
-### Gumroad 설정 (출시 전 필수)
-`config.js`에서 실제 Gumroad 상품 정보로 바꿔 주세요.
+### Gumroad 설정 (2026-12-22 실상품 반영 완료)
+`config.js`에 Goodpick Lab Gumroad 실상품 정보가 들어 있습니다.
 
 ```js
-GUMROAD_PRODUCT_ID: '',                         // Gumroad product_id (있으면 우선 사용)
+GUMROAD_PRODUCT_ID: 'YVr0_AK0xDO3WOfYaUJr9Q==', // Gumroad product_id (있으면 우선 사용)
 GUMROAD_PRODUCT_PERMALINK: 'tcg-profit-scanner-pro', // 상품 permalink
 GUMROAD_URL: 'https://goodpicklab.gumroad.com/l/tcg-profit-scanner-pro'
 ```
@@ -125,7 +125,7 @@ node tests/e2e.mjs
 ## 📦 패키징
 
 ```bash
-python3 tools/pack.py   # → ../downloads/tcg-profit-scanner-v1.0.0.zip (manifest.json이 ZIP 루트)
+python3 tools/pack.py   # → ../downloads/tcg-profit-scanner-v<manifest version>.zip (manifest.json이 ZIP 루트)
 python3 tools/make_icons.py
 ```
 
@@ -146,4 +146,4 @@ Chrome Web Store 제출 절차와 문안은 [`STORE_LISTING.md`](./STORE_LISTING
 
 ---
 
-Made by **Full Art Hunter / GOODPICK LAB** · v1.0.0 · 2026-12-21
+Made by **Full Art Hunter / GOODPICK LAB** · v1.0.1 · 2026-12-22

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "TCG Profit & PSA 10 Scanner — Full Art Hunter",
   "short_name": "TCG Profit Scanner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Net payout, live FX, PSA 10 EV, DEAL badges & cross-platform price search for card listings on eBay, Mercari, SNKRDUNK, Bunjang.",
   "icons": {
     "16": "icons/icon16.png",

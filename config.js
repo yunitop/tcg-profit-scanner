@@ -6,7 +6,7 @@ var TCGPS_CONFIG = {
    * Create the product on Gumroad, then paste its product_id (or keep using the permalink).
    * The extension works fully as a free tier until a product is configured.
    */
-  GUMROAD_PRODUCT_ID: '',
+  GUMROAD_PRODUCT_ID: 'YVr0_AK0xDO3WOfYaUJr9Q==',
   GUMROAD_PRODUCT_PERMALINK: 'tcg-profit-scanner-pro',
   GUMROAD_URL: 'https://goodpicklab.gumroad.com/l/tcg-profit-scanner-pro',
   WEB_APPS: {

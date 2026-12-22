@@ -1,6 +1,6 @@
-# Chrome Web Store — 등록 패키지 문안 (v1.0.0)
+# Chrome Web Store — 등록 패키지 문안 (v1.0.1)
 
-> 제출 파일: `downloads/tcg-profit-scanner-v1.0.0.zip` (manifest.json이 ZIP 루트)
+> 제출 파일: `downloads/tcg-profit-scanner-v1.0.1.zip` (manifest.json이 ZIP 루트)
 > 개인정보처리방침: `privacy.html` → 공개 URL 예: `https://yunitop.github.io/tcg-profit-scanner/privacy.html` (또는 `https://raw.githubusercontent.com/yunitop/tcg-profit-scanner/main/privacy.html`)
 
 ---
@@ -11,7 +11,7 @@
 |---|---|
 | 이름 (Name) | `TCG Profit & PSA 10 Scanner — Full Art Hunter` |
 | 짧은 이름 (Short name) | `TCG Profit Scanner` |
-| 버전 | `1.0.0` |
+| 버전 | `1.0.1` |
 | 카테고리 | Shopping (쇼핑) — 보조: Productivity |
 | 언어 | 한국어 · English · 日本語 · 中文(繁體) · Tiếng Việt |
 | 개발자 | Full Art Hunter / GOODPICK LAB |
@@ -177,19 +177,20 @@ TCG Profit & PSA 10 Scanner tự động đọc giá niêm yết trên eBay, Mer
 
 ## 7. 제출 체크리스트
 
-1. **Gumroad 상품 생성** → `config.js`의 `GUMROAD_PRODUCT_ID`(또는 `GUMROAD_PRODUCT_PERMALINK`)와 `GUMROAD_URL`을 실제 값으로 수정 → `python3 tools/pack.py`로 ZIP 재생성
+1. **Gumroad 상품**은 2026-12-22 공개 완료(`goodpicklab.gumroad.com/l/tcg-profit-scanner-pro`, `product_id` `config.js` 반영) → `python3 tools/pack.py`로 ZIP 재생성
 2. 스토어 개인정보처리방침 URL에 `privacy.html` 공개 주소 입력 (`https://yunitop.github.io/tcg-profit-scanner/privacy.html`)
-3. `downloads/tcg-profit-scanner-v1.0.0.zip` 업로드 (manifest.json이 ZIP 루트)
+3. `downloads/tcg-profit-scanner-v1.0.1.zip` 업로드 (manifest.json이 ZIP 루트)
 4. 스토어 등록정보: 위 이름·요약·상세 설명·카테고리(Shopping) 입력, 스크린샷 3~5장 업로드
 5. Privacy practices: “No user data collected”, remote code “No”, single purpose 입력
 6. 권한 사유: 위 4번 표를 그대로 사용
 7. 심사 참고 노트: 무료 기능은 로그인 없이 즉시 사용 가능. Pro 기능은 Gumroad 라이선스 키로 활성화되며, 테스트가 필요하면 자체 테스트 키를 발급해 전달.
-8. 심사 후 업데이트 시 `manifest.json`의 `version`과 `tools/pack.py`의 출력 파일명을 올려 재패키징.
+8. 심사 후 업데이트 시 `manifest.json`의 `version`을 올려 재패키징 (`tools/pack.py`가 manifest 버전으로 파일명을 만듦).
 
 ---
 
 ## 8. 변경 이력
 
+- **v1.0.1 (2026-12-22)** — Goodpick Lab Gumroad 실상품 `product_id`(`YVr0_AK0xDO3WOfYaUJr9Q==`) 반영, 버전 표기 갱신 (`tools/pack.py`가 manifest 버전을 읽어 ZIP 파일명 생성). CWS 제출본은 아직 v1.0.0(심사 중).
 - **v1.0.0 (2026-12-21)** — 최초 릴리스
   - eBay · Mercari (US/JP) · SNKRDUNK · 번개장터 상품/검색 페이지 지원
   - 플로팅 위젯: 6개 통화(USD·KRW·JPY·TWD·HKD·VND) 실시간 환율 + 오프라인 폴백, 플랫폼 수수료·배송비·PSA 그레이딩비 차감 순정산가, PSA 10 EV·배수 슬라이더
